@@ -57,7 +57,7 @@
     "@zphyrx/typescript-config": "^2.0.1",
     "eslint": "^9.33.0",
     "tailwindcss": "^4.1.11",
-    "typescript": "^5.9.2"
+    "typescript": "^5.9.3"
   },
   "publishConfig": {
     "access": "public"
